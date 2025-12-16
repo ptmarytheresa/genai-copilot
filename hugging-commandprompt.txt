@@ -1,0 +1,6 @@
+ 
+
+
+in command prompt
+
+curl https://router.huggingface.co/v1/chat/completions -H "Authorization: Bearer <your-token>" -H "Content-Type: application/json" -d "{ \"model\": \"deepseek-ai/DeepSeek-V3-0324\", \"messages\": [{ \"role\": \"user\", \"content\": \"How many G in huggingface?\" }], \"stream\": false }"
